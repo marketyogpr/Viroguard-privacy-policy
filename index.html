@@ -1,0 +1,468 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Privacy Policy for ViroGuard / Phone Guardian - A mobile security and device utility application">
+    <title>Privacy Policy - ViroGuard / Phone Guardian</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            line-height: 1.7;
+            color: #2d2d2d;
+            background: linear-gradient(135deg, #0f0f23 0%, #1a1a3f 50%, #16213e 100%);
+            min-height: 100vh;
+            padding: 20px;
+            position: relative;
+            overflow-x: hidden;
+        }
+
+        body::before {
+            content: '';
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: radial-gradient(circle at 20% 50%, rgba(102, 126, 234, 0.1) 0%, transparent 50%),
+                        radial-gradient(circle at 80% 80%, rgba(118, 75, 162, 0.1) 0%, transparent 50%);
+            pointer-events: none;
+            z-index: 0;
+        }
+
+        .page-wrapper {
+            position: relative;
+            z-index: 1;
+        }
+
+        .container {
+            max-width: 950px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 20px;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+            overflow: hidden;
+            animation: slideUp 0.8s ease-out;
+        }
+
+        @keyframes slideUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .header {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 60px 40px;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .header::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            right: -10%;
+            width: 500px;
+            height: 500px;
+            background: radial-gradient(circle, rgba(255,255,255,0.1) 0%, transparent 70%);
+            border-radius: 50%;
+        }
+
+        .header::after {
+            content: '';
+            position: absolute;
+            bottom: -30%;
+            left: -5%;
+            width: 400px;
+            height: 400px;
+            background: radial-gradient(circle, rgba(255,255,255,0.08) 0%, transparent 70%);
+            border-radius: 50%;
+        }
+
+        .header-content {
+            position: relative;
+            z-index: 2;
+        }
+
+        .header-icon {
+            font-size: 3.5em;
+            margin-bottom: 15px;
+            display: inline-block;
+            animation: float 3s ease-in-out infinite;
+        }
+
+        @keyframes float {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-10px); }
+        }
+
+        .header h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: 3em;
+            margin-bottom: 10px;
+            font-weight: 700;
+            letter-spacing: -1px;
+        }
+
+        .header p {
+            font-size: 1.2em;
+            opacity: 0.95;
+            font-weight: 300;
+            letter-spacing: 0.5px;
+        }
+
+        .content {
+            padding: 50px;
+            font-size: 1.05em;
+        }
+
+        .effective-date {
+            background: linear-gradient(135deg, #f0f4ff 0%, #e8edff 100%);
+            padding: 20px 25px;
+            border-left: 5px solid #667eea;
+            margin: 30px 0 40px 0;
+            border-radius: 8px;
+            font-weight: 500;
+            color: #2d2d2d;
+        }
+
+        .intro {
+            font-size: 1.08em;
+            color: #555;
+            line-height: 1.9;
+            margin-bottom: 40px;
+            padding-bottom: 30px;
+            border-bottom: 2px solid #f0f4ff;
+        }
+
+        h2 {
+            color: #667eea;
+            font-size: 1.7em;
+            margin-top: 45px;
+            margin-bottom: 20px;
+            padding-bottom: 12px;
+            border-bottom: 3px solid #667eea;
+            font-weight: 700;
+            letter-spacing: -0.5px;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        h2:first-of-type {
+            margin-top: 0;
+        }
+
+        .section-icon {
+            font-size: 1.3em;
+        }
+
+        p {
+            margin-bottom: 18px;
+            line-height: 1.85;
+            color: #4a4a4a;
+        }
+
+        ul {
+            margin-left: 30px;
+            margin-bottom: 20px;
+        }
+
+        li {
+            margin-bottom: 12px;
+            line-height: 1.8;
+            color: #4a4a4a;
+            position: relative;
+            padding-left: 5px;
+        }
+
+        li::marker {
+            color: #667eea;
+            font-weight: 600;
+        }
+
+        strong {
+            color: #2d2d2d;
+            font-weight: 600;
+        }
+
+        .subsection {
+            background: #f8fafb;
+            padding: 20px 25px;
+            border-radius: 10px;
+            margin: 15px 0;
+            border-left: 4px solid #764ba2;
+            transition: all 0.3s ease;
+        }
+
+        .subsection:hover {
+            background: #f0f4ff;
+            box-shadow: 0 4px 15px rgba(102, 126, 234, 0.1);
+        }
+
+        .subsection strong {
+            color: #667eea;
+            display: block;
+            margin-bottom: 8px;
+            font-size: 1.05em;
+        }
+
+        .subsection p {
+            margin-bottom: 0;
+            color: #555;
+        }
+
+        .contact-section {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 35px;
+            border-radius: 15px;
+            margin-top: 40px;
+            box-shadow: 0 10px 30px rgba(102, 126, 234, 0.2);
+        }
+
+        .contact-section p {
+            color: rgba(255, 255, 255, 0.95);
+            margin-bottom: 15px;
+        }
+
+        .contact-section strong {
+            color: white;
+        }
+
+        .contact-phone {
+            font-size: 1.25em;
+            color: #fff;
+            font-weight: 600;
+            margin: 12px 0;
+            padding: 12px 15px;
+            background: rgba(255, 255, 255, 0.15);
+            border-radius: 8px;
+            display: inline-block;
+            backdrop-filter: blur(10px);
+            transition: all 0.3s ease;
+        }
+
+        .contact-phone:hover {
+            background: rgba(255, 255, 255, 0.25);
+            transform: translateX(5px);
+        }
+
+        .footer {
+            background: linear-gradient(135deg, #f5f7fa 0%, #f0f3f7 100%);
+            padding: 40px;
+            text-align: center;
+            color: #888;
+            font-size: 0.95em;
+            border-top: 1px solid #eee;
+        }
+
+        .footer p {
+            margin-bottom: 12px;
+            font-weight: 500;
+        }
+
+        .section-number {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 35px;
+            height: 35px;
+            background: #667eea;
+            color: white;
+            border-radius: 50%;
+            font-weight: 700;
+            font-size: 0.9em;
+            margin-right: 8px;
+        }
+
+        .highlight {
+            background: linear-gradient(120deg, #667eea 0%, #764ba2 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            font-weight: 700;
+        }
+
+        @media (max-width: 768px) {
+            .header {
+                padding: 40px 25px;
+            }
+
+            .header h1 {
+                font-size: 2.2em;
+            }
+
+            .header-icon {
+                font-size: 2.5em;
+            }
+
+            .content {
+                padding: 30px;
+                font-size: 1em;
+            }
+
+            h2 {
+                font-size: 1.4em;
+                flex-wrap: wrap;
+            }
+
+            body {
+                padding: 10px;
+            }
+
+            .contact-section {
+                padding: 25px;
+            }
+
+            .footer {
+                padding: 25px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="page-wrapper">
+        <div class="container">
+            <div class="header">
+                <div class="header-content">
+                    <div class="header-icon">🔒</div>
+                    <h1>Privacy Policy</h1>
+                    <p>ViroGuard / Phone Guardian</p>
+                </div>
+            </div>
+
+            <div class="content">
+                <div class="effective-date">
+                    <strong>📅 Effective Date:</strong> 2026
+                </div>
+
+                <div class="intro">
+                    <p><span class="highlight">ViroGuard</span> (also referred to as "Phone Guardian" or "the App") is a mobile security and device utility application designed to help users protect their phones, monitor device health, and use smart protection tools such as Anti-Touch alarm, Clap Find, Whistle Find, WiFi security detection, battery monitoring, and device cleaning utilities.</p>
+
+                    <p>Your privacy is extremely important to us. This Privacy Policy explains what information the application accesses, how it is used, and how we protect user data. By installing or using the application, you agree to the practices described in this policy.</p>
+                </div>
+
+                <h2><span class="section-icon">🛡️</span> <span class="section-number">1</span> Zero Data Collection Policy</h2>
+                <p>ViroGuard follows a strict <strong>Zero Data Collection policy</strong>. The application does not collect, store, transmit, or sell any personal user information to external servers.</p>
+                <p><strong>This means the app does not collect:</strong></p>
+                <ul>
+                    <li>Name</li>
+                    <li>Email address</li>
+                    <li>Phone number</li>
+                    <li>Contacts</li>
+                    <li>Messages</li>
+                    <li>Personal files</li>
+                    <li>Device identity linked to a person</li>
+                </ul>
+                <p>All operations performed by the application are executed locally on the user's device. No personal information is uploaded to any cloud server or third-party system.</p>
+
+                <h2><span class="section-icon">💾</span> <span class="section-number">2</span> Local Data Storage</h2>
+                <p>Some features of the application require local device storage to function correctly. For example, when a user sets a security PIN or enables a protection feature, the configuration is saved only on the user's device.</p>
+                <p>This data is stored securely using Android's local storage system such as SharedPreferences or internal storage. The data is protected within the application environment and cannot be accessed by the developer or any external party.</p>
+                <p>If the user uninstalls the application, all locally stored configuration data is automatically removed from the device.</p>
+
+                <h2><span class="section-icon">🔐</span> <span class="section-number">3</span> Permissions and Their Usage</h2>
+                <p>To provide security and device utility features, ViroGuard may request certain device permissions. These permissions are used only for the specific functionality of the app and are never used to collect personal data.</p>
+
+                <div class="subsection">
+                    <strong>🎤 Microphone Permission</strong>
+                    <p>The microphone is used only for sound detection features such as "Clap Find" and "Whistle Find". These features allow the phone to respond to a clap or whistle sound in order to help locate the device. The application does not record, store, or transmit any audio.</p>
+                </div>
+
+                <div class="subsection">
+                    <strong>📁 Storage / Media Permission</strong>
+                    <p>Storage access may be used by features such as Duplicate Clean or Junk Cleaner to scan files on the device in order to identify duplicate images or unnecessary cache files. This helps free storage space. The app does not upload or share any files from the device.</p>
+                </div>
+
+                <div class="subsection">
+                    <strong>📍 Location Permission</strong>
+                    <p>Location permission may be required for certain WiFi-related features such as detecting nearby WiFi networks or identifying suspicious network connections through the WiFi Thief detection feature. Android requires location access for WiFi scanning. The application does not track or store the user's location.</p>
+                </div>
+
+                <div class="subsection">
+                    <strong>📡 Sensor Access</strong>
+                    <p>Certain security features such as Pocket Sense, Flip Silence, and Anti-Touch rely on device sensors like the accelerometer or proximity sensor. These sensors help detect motion, orientation, or when the phone is placed inside a pocket. Sensor data is used only temporarily and is not stored or transmitted.</p>
+                </div>
+
+                <div class="subsection">
+                    <strong>🌐 Network Access</strong>
+                    <p>The application may require internet access for basic functionality such as displaying information updates or improving performance. No personal information is transmitted.</p>
+                </div>
+
+                <h2><span class="section-icon">⏳</span> <span class="section-number">4</span> Background Protection</h2>
+                <p>Some security features run using a foreground service in order to function properly even when the app is minimized or the phone screen is locked. For example, Anti-Touch alarm, Clap detection, or whistle detection may need to run in the background.</p>
+                <p>When these services are active, Android displays a persistent notification icon indicating that the service is running. This ensures transparency and allows users to disable the feature at any time.</p>
+
+                <h2><span class="section-icon">🚫</span> <span class="section-number">5</span> No Third-Party Data Sharing</h2>
+                <p>ViroGuard does not sell, rent, or share user data with third-party companies.</p>
+                <p><strong>The application does not share information with:</strong></p>
+                <ul>
+                    <li>Advertising networks</li>
+                    <li>Analytics platforms</li>
+                    <li>Data brokers</li>
+                    <li>Marketing services</li>
+                </ul>
+                <p>Any processing performed by the app happens locally on the device.</p>
+
+                <h2><span class="section-icon">👤</span> <span class="section-number">6</span> User Control and Data Management</h2>
+                <p>Users have full control over how the application works on their device. Users can enable or disable any feature from the application settings.</p>
+                <p><strong>Users may also:</strong></p>
+                <ul>
+                    <li>Change their security PIN</li>
+                    <li>Disable background features</li>
+                    <li>Turn off microphone-based detection</li>
+                    <li>Disable WiFi scanning</li>
+                    <li>Uninstall the application at any time</li>
+                </ul>
+                <p>When the application is uninstalled, all stored configuration data is automatically deleted from the device.</p>
+
+                <h2><span class="section-icon">👶</span> <span class="section-number">7</span> Children's Privacy</h2>
+                <p>The application is designed as a general utility and security tool and does not intentionally collect information from children under the age of 13. Since the app does not collect personal information, it is considered safe for general audiences.</p>
+
+                <h2><span class="section-icon">🔒</span> <span class="section-number">8</span> Security</h2>
+                <p>We implement reasonable security practices to ensure that the application operates safely on the user's device. Because all processing happens locally and no user data is transmitted to servers, the risk of external data exposure is minimized.</p>
+                <p>However, users should still protect their devices with secure passwords and safe usage practices.</p>
+
+                <h2><span class="section-icon">⚖️</span> <span class="section-number">9</span> Legal Disclaimer</h2>
+                <p>ViroGuard is designed as a device security assistance tool. While the application provides useful features such as alarms, device monitoring, and protection tools, it cannot guarantee the prevention of theft or unauthorized access in all situations.</p>
+                <p>Users remain responsible for the physical security of their devices.</p>
+
+                <h2><span class="section-icon">📢</span> <span class="section-number">10</span> Changes to This Privacy Policy</h2>
+                <p>This Privacy Policy may be updated from time to time in order to reflect improvements in the application, new features, or changes required by platform policies.</p>
+                <p>When updates occur, the revised version will be made available within the application or the official privacy policy page.</p>
+
+                <h2><span class="section-icon">📞</span> <span class="section-number">11</span> Contact Information</h2>
+                <div class="contact-section">
+                    <p><strong>If you have any questions, feedback, or concerns regarding this Privacy Policy or the application, you can contact the developer using the following contact numbers:</strong></p>
+                    <div class="contact-phone">📱 Phone: +91 9588819276</div>
+                    <div class="contact-phone">📱 Phone: +91 7878488474</div>
+                    <p style="margin-top: 20px;">Support requests and privacy-related questions can be directed through these contact numbers.</p>
+                </div>
+
+                <p style="margin-top: 35px; font-style: italic; color: #666; text-align: center; padding: 20px; background: #f8fafb; border-radius: 10px;">By using ViroGuard / Phone Guardian, you agree to the terms described in this Privacy Policy.</p>
+            </div>
+
+            <div class="footer">
+                <p>&copy; 2026 ViroGuard / Phone Guardian. All rights reserved.</p>
+                <p>This page is hosted securely for your privacy.</p>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
